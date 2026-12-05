@@ -9,6 +9,10 @@ spring:
     hibernate:
       ddl-auto: validate
     open-in-view: false
+  web:
+    error:
+      include-message: always
+      include-binding-errors: always
 
 management:
   endpoints:
